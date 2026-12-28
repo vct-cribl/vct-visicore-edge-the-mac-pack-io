@@ -1,7 +1,7 @@
 inputs:
   vct_in_macos_ul_all:
     type: apple_unified_logs
-    description: Collects everything the other six Unified Logs Sources collect. Use it instead of them, not with them.
+    description: Collects everything the other six Unified Logs Sources collect. If you turn this on, do NOT turn on any other vct_in_macos_ul Source, or events arrive twice.
     disabled: true
     sendToRoutes: true
     pqEnabled: false
@@ -85,8 +85,8 @@ inputs:
       "userspace watchdog timeout" OR eventMessage CONTAINS[c] "GPU restart" OR
       eventMessage CONTAINS[c] "gpu hang")
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_all'"
   vct_in_macos_ul_authentication:
     type: apple_unified_logs
     description: Collects screen unlocks and sign-ins, including SSH, Screen Sharing, and SMB.
@@ -123,8 +123,8 @@ inputs:
       eventMessage CONTAINS[c] "authentication succeeded" OR eventMessage
       CONTAINS[c] "authenticated"))
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_authentication'"
 
   vct_in_macos_ul_stability:
     type: apple_unified_logs
@@ -146,8 +146,8 @@ inputs:
       eventMessage CONTAINS[c] "gpu hang"
     readMode: newest
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_health
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_stability'"
 
   vct_in_macos_file_system_log:
     type: file
@@ -164,8 +164,8 @@ inputs:
       - "*/system.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_syslog_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_system_log'"
 
   vct_in_macos_file_install_log:
     type: file
@@ -182,8 +182,8 @@ inputs:
       - "*/install.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_syslog_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_install_log'"
 
   vct_in_macos_file_sudo_log:
     type: file
@@ -200,8 +200,8 @@ inputs:
       - "*/sudo.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_syslog_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log'"
 
   vct_in_macos_file_wifi_log:
     type: file
@@ -218,8 +218,8 @@ inputs:
       - "*/wifi.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_syslog_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log'"
   vct_in_macos_ul_system_security:
     type: apple_unified_logs
     disabled: true
@@ -255,8 +255,8 @@ inputs:
       "Profile installed") AND NOT eventMessage CONTAINS
       "checking installed configuration profiles")
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_system_security'"
 
   vct_in_macos_ul_tcc_privacy:
     type: apple_unified_logs
@@ -270,8 +270,8 @@ inputs:
       process == "tccd" AND subsystem == "com.apple.TCC" AND eventMessage
       BEGINSWITH "Publishing <TCCDEvent:"
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_tcc_privacy'"
 
   vct_in_macos_ul_application_firewall:
     type: apple_unified_logs
@@ -291,8 +291,8 @@ inputs:
       eventMessage CONTAINS[c]
       "Application firewall preferences saved successfully")
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall'"
 
   vct_in_macos_ul_volume_mounts:
     type: apple_unified_logs
@@ -309,8 +309,8 @@ inputs:
       OR eventMessage BEGINSWITH "hfs: mounted " OR eventMessage BEGINSWITH
       "hfs: unmount initiated on ")
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_unified_logs
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_ul_volume_mounts'"
 
   vct_in_macos_file_jamf_pro:
     type: file
@@ -327,8 +327,8 @@ inputs:
       - "*/jamf.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_agent_text_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_jamf_pro'"
 
   vct_in_macos_file_jamf_protect:
     type: file
@@ -345,8 +345,8 @@ inputs:
       - "*/JamfProtect.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_json_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_jamf_protect'"
 
   vct_in_macos_file_munki:
     type: file
@@ -364,8 +364,8 @@ inputs:
       - "*/Install.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_agent_text_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_munki'"
 
   vct_in_macos_file_osquery:
     type: file
@@ -383,5 +383,5 @@ inputs:
       - "*/osqueryd.snapshots.log"
     tailOnly: true
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_macos_json_files
+      - name: __packsource
+        value: "'vct-visicore-edge-the-mac-pack-io.macos_file_osquery'"

@@ -19,7 +19,7 @@
     "activityIdentifier": "0",
     "_raw": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
     "__bytes": 422,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -42,7 +42,7 @@
     "activityIdentifier": "0",
     "_raw": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
     "__bytes": 422,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -65,7 +65,7 @@
     "activityIdentifier": "0",
     "_raw": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
     "__bytes": 422,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -88,7 +88,7 @@
     "activityIdentifier": "0",
     "_raw": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
     "__bytes": 422,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -111,7 +111,7 @@
     "activityIdentifier": "0",
     "_raw": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
     "__bytes": 422,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -134,7 +134,7 @@
     "activityIdentifier": "228072742",
     "_raw": "-[LWDefaultScreenLockUI authFailWithMessage:numFailedAttempts:] | enter. INCORRECT password",
     "__bytes": 366,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -155,7 +155,7 @@
     "activityIdentifier": "0",
     "_raw": "Accepted publickey for example-user from ::1 port 49269 ssh2: ED25519 SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexampleE",
     "__bytes": 389,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -176,7 +176,7 @@
     "activityIdentifier": "0",
     "_raw": "Accepted publickey for example-user from ::1 port 49272 ssh2: ED25519 SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexampleE",
     "__bytes": 389,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -197,7 +197,7 @@
     "activityIdentifier": "0",
     "_raw": "Accepted publickey for example-user from ::1 port 49275 ssh2: ED25519 SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexampleE",
     "__bytes": 389,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_authentication",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication"
   },
   {
@@ -220,7 +220,7 @@
     "activityIdentifier": "14963",
     "_raw": "registerLaunchItem: plist or executable is modified",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -243,7 +243,7 @@
     "activityIdentifier": "14963",
     "_raw": "registerLaunchItem: updated item with same LWCR: uuid=00000000-0000-0000-0000-000000000000, name=systemsetup, type=legacy daemon, disposition=[enabled, allowed, not notified], identifier=16.com.veertu.anka.addons.systemsetup, url=file:///Library/LaunchDaemons/com.veertu.anka.addons.systemsetup.plist",
     "__bytes": 575,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -266,7 +266,7 @@
     "activityIdentifier": "14971",
     "_raw": "registerLaunchItem: plist or executable is modified",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -289,7 +289,7 @@
     "activityIdentifier": "14971",
     "_raw": "registerLaunchItem: updated item with same LWCR: uuid=00000000-0000-0000-0000-000000000000, name=launchctl, type=legacy daemon, disposition=[enabled, allowed, not notified], identifier=16.com.veertu.anka.addons.ssh, url=file:///Library/LaunchDaemons/com.veertu.anka.addons.ssh.plist",
     "__bytes": 557,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -312,7 +312,7 @@
     "activityIdentifier": "115618",
     "_raw": "registerLaunchItem: plist or executable is modified",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -335,7 +335,7 @@
     "activityIdentifier": "115618",
     "_raw": "registerLaunchItem: updated item with same LWCR: uuid=00000000-0000-0000-0000-000000000000, name=defaults, type=legacy agent, disposition=[enabled, allowed, not notified], identifier=8.com.veertu.anka.addons.locale, url=file:///Library/LaunchAgents/com.veertu.anka.addons.locale.plist",
     "__bytes": 559,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -358,7 +358,7 @@
     "activityIdentifier": "115623",
     "_raw": "registerLaunchItem: plist or executable is modified",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -381,7 +381,7 @@
     "activityIdentifier": "115623",
     "_raw": "registerLaunchItem: updated item with same LWCR: uuid=00000000-0000-0000-0000-000000000000, name=defaults, type=legacy agent, disposition=[enabled, allowed, not notified], identifier=8.com.veertu.anka.addons.screenunsaver, url=file:///Library/LaunchAgents/com.veertu.anka.addons.screenunsaver.plist",
     "__bytes": 573,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -404,7 +404,7 @@
     "activityIdentifier": "85069",
     "_raw": "Publishing <TCCDEvent: type=Create, service=kTCCServiceAppleEvents, identifier_type=Bundle ID, identifier=org.example.notes> to 3 subscribers: {\n    452 = \"<TCCDEventSubscriber: token=452, state=Initial, csid=(null)>\";\n    454 = \"<TCCDEventSubscriber: token=454, state=Initial, csid=(null)>\";\n    446 = \"<TCCDEventSubscriber: token=446, state=Initial, csid=(null)>\";\n}",
     "__bytes": 643,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_tcc_privacy",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_tcc_privacy"
   },
   {
@@ -427,7 +427,7 @@
     "activityIdentifier": "85071",
     "_raw": "Publishing <TCCDEvent: type=Create, service=kTCCServiceAppleEvents, identifier_type=Bundle ID, identifier=org.example.editor> to 3 subscribers: {\n    452 = \"<TCCDEventSubscriber: token=452, state=Passed, csid=com.apple.chronod>\";\n    454 = \"<TCCDEventSubscriber: token=454, state=Passed, csid=com.apple.photolibraryd>\";\n    446 = \"<TCCDEventSubscriber: token=446, state=Initial, csid=(null)>\";\n}",
     "__bytes": 670,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_tcc_privacy",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_tcc_privacy"
   },
   {
@@ -450,7 +450,7 @@
     "activityIdentifier": "98625",
     "_raw": "Publishing <TCCDEvent: type=Delete, service=kTCCServiceAppleEvents, identifier_type=Bundle ID, identifier=org.example.notes> to 3 subscribers: {\n    452 = \"<TCCDEventSubscriber: token=452, state=Passed, csid=com.apple.chronod>\";\n    454 = \"<TCCDEventSubscriber: token=454, state=Passed, csid=com.apple.photolibraryd>\";\n    446 = \"<TCCDEventSubscriber: token=446, state=Initial, csid=(null)>\";\n}",
     "__bytes": 669,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_tcc_privacy",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_tcc_privacy"
   },
   {
@@ -473,7 +473,7 @@
     "activityIdentifier": "98657",
     "_raw": "Publishing <TCCDEvent: type=Delete, service=kTCCServiceAppleEvents, identifier_type=Bundle ID, identifier=org.example.editor> to 3 subscribers: {\n    452 = \"<TCCDEventSubscriber: token=452, state=Passed, csid=com.apple.chronod>\";\n    454 = \"<TCCDEventSubscriber: token=454, state=Passed, csid=com.apple.photolibraryd>\";\n    446 = \"<TCCDEventSubscriber: token=446, state=Initial, csid=(null)>\";\n}",
     "__bytes": 670,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_tcc_privacy",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_tcc_privacy"
   },
   {
@@ -494,7 +494,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.bsd",
     "__bytes": 325,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -515,7 +515,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.dsep",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -536,7 +536,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.iokit",
     "__bytes": 327,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -557,7 +557,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.libkern",
     "__bytes": 329,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -578,7 +578,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.mach",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -599,7 +599,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.private",
     "__bytes": 329,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -620,7 +620,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kpi.unsupported",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -641,7 +641,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kec.corecrypto",
     "__bytes": 332,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -662,7 +662,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kec.AppleEncryptedArchive",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -683,7 +683,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kec.Compression",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -704,7 +704,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kec.Libm",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -725,7 +725,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kec.pthread",
     "__bytes": 329,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -746,7 +746,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOCryptoAcceleratorFamily",
     "__bytes": 349,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -767,7 +767,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kext.CoreTrust",
     "__bytes": 332,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -788,7 +788,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.security.AppleImage4",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -809,7 +809,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.CoreAnalyticsFamily",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -830,7 +830,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleMobileFileIntegrity",
     "__bytes": 349,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -851,7 +851,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kext.AppleMatch",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -872,7 +872,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOStorageFamily",
     "__bytes": 339,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -893,7 +893,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.security.sandbox",
     "__bytes": 334,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -914,7 +914,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.security.quarantine",
     "__bytes": 337,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -935,7 +935,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.AppleSystemPolicy",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -956,7 +956,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOReportFamily",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -977,7 +977,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOSlowAdaptiveClockingFamily",
     "__bytes": 352,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -998,7 +998,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleARMPlatform",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1019,7 +1019,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleCallbackPowerSource",
     "__bytes": 349,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1040,7 +1040,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOHIDFamily",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1061,7 +1061,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IONetworkingFamily",
     "__bytes": 342,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1082,7 +1082,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOPCIFamily",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1103,7 +1103,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOSerialFamily",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1124,7 +1124,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleVirtIO",
     "__bytes": 336,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1145,7 +1145,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.AppleVirtIOStorage",
     "__bytes": 342,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1166,7 +1166,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.mDNSOffloadUserClient",
     "__bytes": 346,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1187,7 +1187,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOSkywalkFamily",
     "__bytes": 339,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1208,7 +1208,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleOnboardSerial",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1229,7 +1229,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOAccessoryManager",
     "__bytes": 342,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1250,7 +1250,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.usb.AppleUSBCommon",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1271,7 +1271,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOUSBDeviceFamily",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1292,7 +1292,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleVirtualPlatform",
     "__bytes": 345,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1313,7 +1313,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.FairPlayIOKit",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1334,7 +1334,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleDiskImages2",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1355,7 +1355,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleEffaceableStorage",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1376,7 +1376,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleFDEKeyStore",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1397,7 +1397,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IORSMFamily",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1418,7 +1418,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleRSMChannel",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1439,7 +1439,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.IODARTFamily",
     "__bytes": 337,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1460,7 +1460,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleUIO",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1481,7 +1481,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleVPCredentialManager",
     "__bytes": 349,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1502,7 +1502,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleVPKeyStore",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1523,7 +1523,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.EndpointSecurity",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1544,7 +1544,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.IOSlaveProcessor",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1565,7 +1565,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleA7IOP",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1586,7 +1586,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleARMPMU",
     "__bytes": 336,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1607,7 +1607,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleEmbeddedTempSensor",
     "__bytes": 348,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1628,7 +1628,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.RTBuddy",
     "__bytes": 332,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1649,7 +1649,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleSMC",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1670,7 +1670,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleUSBHostMergeProperties",
     "__bytes": 352,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1691,7 +1691,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOPortFamily",
     "__bytes": 336,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1712,7 +1712,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOUSBHostFamily",
     "__bytes": 339,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1733,7 +1733,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOBluetoothFamily",
     "__bytes": 341,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1754,7 +1754,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOGraphicsFamily",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1775,7 +1775,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.DiskImages",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1796,7 +1796,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOKitRegistryCompatibility",
     "__bytes": 350,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1817,7 +1817,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOTimeSyncFamily",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1838,7 +1838,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.usb.AppleUSBUserHCI",
     "__bytes": 344,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1859,7 +1859,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOSCSIArchitectureModelFamily",
     "__bytes": 353,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1880,7 +1880,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOUSBMassStorageDriver",
     "__bytes": 346,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1901,7 +1901,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOUserEthernet",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1922,7 +1922,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleSEPManager",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1943,7 +1943,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleMobileApNonce",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1964,7 +1964,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleARMGIC",
     "__bytes": 336,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -1985,7 +1985,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleS8000AES",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2006,7 +2006,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.ApplePVPanic",
     "__bytes": 337,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2027,7 +2027,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOSurface",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2048,7 +2048,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.AppleParavirtIOSurface",
     "__bytes": 346,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2069,7 +2069,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleAudioClockLibs",
     "__bytes": 344,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2090,7 +2090,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleIISController",
     "__bytes": 343,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2111,7 +2111,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOAudio2Family",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2132,7 +2132,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOCECFamily",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2153,7 +2153,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOHDCPFamily",
     "__bytes": 336,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2174,7 +2174,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOAVFamily",
     "__bytes": 334,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2195,7 +2195,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOGPUFamily",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2216,7 +2216,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleM2ScalerCSCDriver",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2237,7 +2237,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.iokit.IOMobileGraphicsFamily",
     "__bytes": 346,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2258,7 +2258,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleParavirtGPUIOGPUFamily",
     "__bytes": 352,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2279,7 +2279,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.BootCache",
     "__bytes": 327,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2300,7 +2300,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.hfs.encodings.kext",
     "__bytes": 348,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2321,7 +2321,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.hfs.kext",
     "__bytes": 338,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2342,7 +2342,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.IOTextEncryptionFamily",
     "__bytes": 340,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2363,7 +2363,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.usb.AppleUSBHostPacketFilter",
     "__bytes": 353,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2384,7 +2384,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.apfs",
     "__bytes": 334,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2405,7 +2405,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.lifs",
     "__bytes": 334,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2426,7 +2426,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.kext.triggers",
     "__bytes": 331,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2447,7 +2447,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.nfs",
     "__bytes": 333,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2468,7 +2468,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.driver.AppleBSDKextStarter",
     "__bytes": 344,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2489,7 +2489,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.filesystems.tmpfs",
     "__bytes": 335,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2510,7 +2510,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.nke.ppp",
     "__bytes": 325,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2531,7 +2531,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.nke.l2tp",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2552,7 +2552,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.AppleFSCompression.AppleFSCompressionTypeDataless",
     "__bytes": 367,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2573,7 +2573,7 @@
     "activityIdentifier": "0",
     "_raw": "Received kext load notification: com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
     "__bytes": 363,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2596,7 +2596,7 @@
     "activityIdentifier": "0",
     "_raw": "log run noninteractively, parent: 4771 (sudo), args: 'log' 'config' '--mode' 'level:debug' '--subsystem' 'com.example.test'",
     "__bytes": 398,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2619,7 +2619,7 @@
     "activityIdentifier": "0",
     "_raw": "log run noninteractively, parent: 4774 (sudo), args: 'log' 'config' '--reset' '--subsystem' 'com.example.test'",
     "__bytes": 385,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2642,7 +2642,7 @@
     "activityIdentifier": "0",
     "_raw": "log run noninteractively, parent: 5529 (sudo), args: 'log' 'config' '--mode' 'level:debug' '--subsystem' 'com.example.test'",
     "__bytes": 398,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2665,7 +2665,7 @@
     "activityIdentifier": "0",
     "_raw": "log run noninteractively, parent: 5531 (sudo), args: 'log' 'config' '--reset' '--subsystem' 'com.example.test'",
     "__bytes": 385,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2688,7 +2688,7 @@
     "activityIdentifier": "0",
     "_raw": "log run noninteractively, parent: 6153 (sudo), args: 'log' 'config' '--mode' 'level:debug' '--subsystem' 'com.example.test'",
     "__bytes": 398,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_system_security",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_system_security"
   },
   {
@@ -2711,7 +2711,7 @@
     "activityIdentifier": "0",
     "_raw": "Starting Application Firewall.",
     "__bytes": 305,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2734,7 +2734,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (setupFilterManager)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2757,7 +2757,7 @@
     "activityIdentifier": "0",
     "_raw": "Starting Application Firewall.",
     "__bytes": 305,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2780,7 +2780,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (setupFilterManager)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2803,7 +2803,7 @@
     "activityIdentifier": "0",
     "_raw": "Starting Application Firewall.",
     "__bytes": 305,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2826,7 +2826,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (setupFilterManager)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2849,7 +2849,7 @@
     "activityIdentifier": "0",
     "_raw": "Starting Application Firewall.",
     "__bytes": 305,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2872,7 +2872,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (setupFilterManager)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2895,7 +2895,7 @@
     "activityIdentifier": "0",
     "_raw": "Starting Application Firewall.",
     "__bytes": 305,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2918,7 +2918,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (setupFilterManager)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2941,7 +2941,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (updateVendorConfig)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2964,7 +2964,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (updateVendorConfig)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -2987,7 +2987,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (updateVendorConfig)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -3010,7 +3010,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (updateVendorConfig)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -3033,7 +3033,7 @@
     "activityIdentifier": "0",
     "_raw": "Application firewall preferences saved successfully (updateVendorConfig)",
     "__bytes": 347,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_application_firewall",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_application_firewall"
   },
   {
@@ -3054,7 +3054,7 @@
     "activityIdentifier": "0",
     "_raw": "hfs: mounted Example on device disk7s1",
     "__bytes": 313,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_volume_mounts",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_volume_mounts"
   },
   {
@@ -3075,7 +3075,7 @@
     "activityIdentifier": "0",
     "_raw": "hfs: unmount initiated on Example on device disk7s1",
     "__bytes": 326,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_volume_mounts",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_volume_mounts"
   },
   {
@@ -3096,7 +3096,7 @@
     "activityIdentifier": "0",
     "_raw": "apfs_log_op_with_proc:3197: disk8s1 mount-complete volume Example, requested by: mount_apfs (pid 2900); parent: mount (pid 2899)",
     "__bytes": 403,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_volume_mounts",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_volume_mounts"
   },
   {
@@ -3117,7 +3117,7 @@
     "activityIdentifier": "0",
     "_raw": "apfs_log_op_with_proc:3197: disk8s1 unmounting volume Example, requested by: diskarbitrationd (pid 117); parent: launchd (pid 1)",
     "__bytes": 403,
-    "datatype": "macos_unified_logs",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_volume_mounts",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_volume_mounts"
   }
 ]

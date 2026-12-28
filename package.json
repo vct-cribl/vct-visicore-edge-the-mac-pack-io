@@ -1,8 +1,8 @@
 {
   "name": "vct-visicore-edge-the-mac-pack-io",
-  "version": "0.7.3",
+  "version": "0.8.4",
   "minLogStreamVersion": "4.18.0",
-  "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
+  "author": "Jacob Evans - VisiCore Tech",
   "description": "Collects macOS security and stability events, and system and vendor logs, with Cribl Edge.",
   "displayName": "VisiCore - The Mac Pack",
   "tags": {
@@ -14,6 +14,11 @@
     ],
     "dataType": [
       "logs"
+    ],
+    "useCase": [
+      "routing",
+      "filtering",
+      "enrichment"
     ]
   },
   "exports": []

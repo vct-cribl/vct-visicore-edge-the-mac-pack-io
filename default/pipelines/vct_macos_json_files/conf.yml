@@ -10,7 +10,7 @@ functions:
     disabled: false
     conf:
       comment: >-
-        Handles Jamf Protect and osquery JSON logs. Adds the OCSF version, product, and operating system, plus the OCSF class and Sigma category where they apply, without replacing existing values. Optionally sets the Splunk sourcetype and index.
+        Handles Jamf Protect and osquery JSON logs. Adds the OCSF version, product, and operating system, plus the OCSF class and Sigma category where they apply, without replacing existing values. Sets the datatype of osquery events. Optionally sets the Splunk sourcetype and index.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"
@@ -47,12 +47,20 @@ functions:
       remove:
         - __ocsf
   - id: eval
+    description: Sets the datatype of osquery events to the sourcetype that Splunk's osquery add-on uses
+    filter: __packsource=='vct-visicore-edge-the-mac-pack-io.macos_file_osquery'
+    disabled: false
+    conf:
+      add:
+        - name: datatype
+          value: "/snapshots/.test(source) ? C.vars.vct_datatype_osquery_snapshots : C.vars.vct_datatype_osquery_results"
+  - id: eval
     description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
     filter: C.vars.vct_enable_splunk_fields
     disabled: false
     conf:
       add:
         - name: sourcetype
-          value: datatype
+          value: datatype || __packsource
         - name: index
           value: C.vars.vct_index_security

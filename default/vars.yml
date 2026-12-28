@@ -1,31 +1,16 @@
-vct_datatype_macos_unified_logs:
+vct_datatype_osquery_results:
   lib: custom
-  description: The datatype of the security Unified Log events. Change it to any name you like.
+  description: The datatype of the osquery results log. The default is the sourcetype of Splunk's osquery add-on.
   type: string
-  value: "'macos_unified_logs'"
-vct_datatype_macos_health:
+  value: "'osquery:results'"
+vct_datatype_osquery_snapshots:
   lib: custom
-  description: The datatype of the stability events. Change it to any name you like.
+  description: The datatype of the osquery snapshots log. The default is the sourcetype of Splunk's osquery add-on.
   type: string
-  value: "'macos_health'"
-vct_datatype_macos_syslog_files:
-  lib: custom
-  description: The datatype of the system, install, sudo, and Wi-Fi log events. Change it to any name you like.
-  type: string
-  value: "'macos_syslog_files'"
-vct_datatype_macos_agent_text_files:
-  lib: custom
-  description: The datatype of the Jamf Pro and Munki log events. Change it to any name you like.
-  type: string
-  value: "'macos_agent_text_files'"
-vct_datatype_macos_json_files:
-  lib: custom
-  description: The datatype of the Jamf Protect and osquery log events. Change it to any name you like.
-  type: string
-  value: "'macos_json_files'"
+  value: "'osquery:snapshots'"
 vct_enable_splunk_fields:
   lib: custom
-  description: For Splunk only. Set to true to add sourcetype (copied from datatype) and index.
+  description: For Splunk only. Set to true to add index and sourcetype.
   type: boolean
   value: "false"
 vct_index_security:

@@ -17,7 +17,7 @@
     "activityIdentifier": "0",
     "_raw": "No persisted cache on this platform.",
     "__bytes": 311,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -38,7 +38,7 @@
     "activityIdentifier": "0",
     "_raw": "Model name = <private>",
     "__bytes": 297,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -59,7 +59,7 @@
     "activityIdentifier": "0",
     "_raw": "retrieved current device boot-args: <private>",
     "__bytes": 320,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -80,7 +80,7 @@
     "parentActivityIdentifier": "0",
     "_raw": "Retrieve User by ID",
     "__bytes": 294,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -103,7 +103,7 @@
     "activityIdentifier": "0",
     "_raw": "[0x101737fd0] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon",
     "__bytes": 378,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -124,7 +124,7 @@
     "activityIdentifier": "0",
     "_raw": "Could not find CLPC service",
     "__bytes": 302,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -145,7 +145,7 @@
     "activityIdentifier": "0",
     "_raw": "Could not find PMGR service",
     "__bytes": 302,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -166,7 +166,7 @@
     "activityIdentifier": "0",
     "_raw": "update power save active: <decode: missing data>",
     "__bytes": 323,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -187,7 +187,7 @@
     "activityIdentifier": "0",
     "_raw": "Couldn't connect to smc! error: 0xe00002f0",
     "__bytes": 317,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -208,7 +208,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to read from file <private>. err:Error Domain=NSCocoaErrorDomain Code=3840 UserInfo={NSDebugDescription=<private>}",
     "__bytes": 396,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -229,7 +229,7 @@
     "activityIdentifier": "0",
     "_raw": "Persistent NVRAM  missing!",
     "__bytes": 301,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -250,7 +250,7 @@
     "activityIdentifier": "0",
     "_raw": "Error: readNVRAMData Failed to read LTS State from NVRam",
     "__bytes": 331,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -271,7 +271,7 @@
     "activityIdentifier": "0",
     "_raw": "readNVRAM: Failed to read LTS State from NVRam",
     "__bytes": 321,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -292,7 +292,7 @@
     "activityIdentifier": "0",
     "_raw": "No valid NVRam and NAND data. Nothing to send to PMP",
     "__bytes": 327,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -313,7 +313,7 @@
     "activityIdentifier": "0",
     "_raw": "Retrieving initial data from PMP and storing in NAND & NVRAM",
     "__bytes": 335,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -336,7 +336,7 @@
     "activityIdentifier": "0",
     "_raw": "No previous DumpPanic finish cookie",
     "__bytes": 310,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -359,7 +359,7 @@
     "activityIdentifier": "0",
     "_raw": "DumpPanic launched after boot to check for device panic data",
     "__bytes": 335,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -382,7 +382,7 @@
     "activityIdentifier": "0",
     "_raw": "Flush preoslog",
     "__bytes": 289,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -405,7 +405,7 @@
     "activityIdentifier": "0",
     "_raw": "Found a valid preoslog buffer at va <private>, size 262144 bytes, write offset 2731, source iboot, wrapped 0",
     "__bytes": 383,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -428,7 +428,7 @@
     "activityIdentifier": "0",
     "_raw": "Warning: preoslog log timestamps are not original, they are assigned later when the buffer is being flushed",
     "__bytes": 382,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -451,7 +451,7 @@
     "activityIdentifier": "0",
     "_raw": "preoslog dump begin",
     "__bytes": 294,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -474,7 +474,7 @@
     "activityIdentifier": "0",
     "_raw": "======== Start of iBootStage1 serial output. ========",
     "__bytes": 328,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -497,7 +497,7 @@
     "activityIdentifier": "0",
     "_raw": "d77fec40d6d8952:1253",
     "__bytes": 295,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -520,7 +520,7 @@
     "activityIdentifier": "0",
     "_raw": "89994699affdef:139",
     "__bytes": 293,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -543,7 +543,7 @@
     "activityIdentifier": "0",
     "_raw": "image <<PTR>>: bdev <<PTR>> type illb offset 0x20000 len 0x4e665",
     "__bytes": 339,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -566,7 +566,7 @@
     "activityIdentifier": "0",
     "_raw": "image <<PTR>>: bdev <<PTR>> type logo offset 0x6e665 len 0x377f",
     "__bytes": 338,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -589,7 +589,7 @@
     "activityIdentifier": "0",
     "_raw": "",
     "__bytes": 275,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -612,7 +612,7 @@
     "activityIdentifier": "0",
     "_raw": "=======================================",
     "__bytes": 314,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -635,7 +635,7 @@
     "activityIdentifier": "0",
     "_raw": "::",
     "__bytes": 277,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -658,7 +658,7 @@
     "activityIdentifier": "0",
     "_raw": ":: 🔥🌸 Microkernel iBootStage1 for vma2 Copyright 2007-2026, Apple Inc.",
     "__bytes": 347,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -681,7 +681,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tLocal boot, Board 0x20 (vma2ap)/Rev 0x0",
     "__bytes": 317,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -704,7 +704,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tBUILD_TAG: mBoot-18000.161.10",
     "__bytes": 307,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -727,7 +727,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tUUID: 00000000-0000-0000-0000-000000000000",
     "__bytes": 320,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -750,7 +750,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tBUILD_STYLE: RELEASE",
     "__bytes": 298,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -773,7 +773,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tUSB_SERIAL_NUMBER: SDOM:01 CPID:FE00 CPRV:00 CPFM:03 SCEP:01 BDID:20 ECID:0000000000000000 IBFL:FD",
     "__bytes": 376,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -796,7 +796,7 @@
     "activityIdentifier": "0",
     "_raw": "======== End of iBootStage1 serial output. ========",
     "__bytes": 326,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -819,7 +819,7 @@
     "activityIdentifier": "0",
     "_raw": "::\tUSB_SERIAL_NUMBER: SDOM:01 CPID:FE00 CPRV:00 CPFM:03 SCEP:01 BDID:20 ECID:0000000000000000 IBFL:BC SRNM:[EXAMPLE123]",
     "__bytes": 394,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -842,7 +842,7 @@
     "activityIdentifier": "0",
     "_raw": "preoslog dump end",
     "__bytes": 292,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -865,7 +865,7 @@
     "activityIdentifier": "0",
     "_raw": "open_dprotected_np(/System/Volumes/VM/kernelcore, O_RDONLY): -1 ([2: No such file or directory])",
     "__bytes": 371,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -888,7 +888,7 @@
     "activityIdentifier": "0",
     "_raw": "found hw.osenvironment:",
     "__bytes": 298,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -911,7 +911,7 @@
     "activityIdentifier": "0",
     "_raw": "IOService match returned an empty iterator",
     "__bytes": 317,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -934,7 +934,7 @@
     "activityIdentifier": "0",
     "_raw": "No socd data found in local device",
     "__bytes": 309,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -957,7 +957,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to locate primary PMU service",
     "__bytes": 311,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -980,7 +980,7 @@
     "activityIdentifier": "0",
     "_raw": "No boot fault data found in local device",
     "__bytes": 315,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1003,7 +1003,7 @@
     "activityIdentifier": "0",
     "_raw": "Device tree indicates that device never supported legacy panic path",
     "__bytes": 342,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1026,7 +1026,7 @@
     "activityIdentifier": "0",
     "_raw": "AppleNVMeReadPanicLogData successfully extracted 5242880 bytes of data.",
     "__bytes": 346,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1049,7 +1049,7 @@
     "activityIdentifier": "0",
     "_raw": "5242880 bytes were read from the file or device, but it did not contain any paniclog data (buffer was all zeros).",
     "__bytes": 388,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1072,7 +1072,7 @@
     "activityIdentifier": "0",
     "_raw": "No paniclog data found in local device",
     "__bytes": 313,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1095,7 +1095,7 @@
     "activityIdentifier": "0",
     "_raw": "[0x1033cf630] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd",
     "__bytes": 373,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1118,7 +1118,7 @@
     "activityIdentifier": "0",
     "_raw": "Skipping writing ResetCounter log as no unexpected resets detected",
     "__bytes": 341,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1141,7 +1141,7 @@
     "activityIdentifier": "0",
     "_raw": "No launchd core found at /cores/core.1",
     "__bytes": 313,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1164,7 +1164,7 @@
     "activityIdentifier": "0",
     "_raw": "write {\n    \"00000000-0000-0000-0000-000000000000\" = \"\";\n} to /var/db/com.apple.DumpPanic.panicLogPathBreadcrumb",
     "__bytes": 387,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1187,7 +1187,7 @@
     "activityIdentifier": "0",
     "_raw": "Creating a new key file",
     "__bytes": 298,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1210,7 +1210,7 @@
     "activityIdentifier": "0",
     "_raw": "Entering exit handler.",
     "__bytes": 297,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1233,7 +1233,7 @@
     "activityIdentifier": "0",
     "_raw": "Queueing exit procedure onto XPC queue. Any further messages sent will be discarded. activeSendTransactions=1",
     "__bytes": 384,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1254,7 +1254,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to find ApplePMPv2 service in the registry",
     "__bytes": 324,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1275,7 +1275,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to read die count for registry",
     "__bytes": 312,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1296,7 +1296,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to update the LTS State Common Struct from PMP",
     "__bytes": 328,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1317,7 +1317,7 @@
     "activityIdentifier": "0",
     "_raw": "Failed to update! Cleaning up ltsStateData",
     "__bytes": 317,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1338,7 +1338,7 @@
     "activityIdentifier": "0",
     "_raw": "updatePersistenceLTSState: Failed to get updated LTS state",
     "__bytes": 333,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1359,7 +1359,7 @@
     "activityIdentifier": "0",
     "_raw": "initializeLTSPersistence: Failed to update persistence files!",
     "__bytes": 336,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1382,7 +1382,7 @@
     "activityIdentifier": "0",
     "_raw": "[0x10173bb30] activating connection: mach=true listener=false peer=false name=com.apple.duetactivityscheduler",
     "__bytes": 384,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1405,7 +1405,7 @@
     "activityIdentifier": "0",
     "_raw": "[0x10173cdf0] activating connection: mach=true listener=true peer=false name=com.apple.bg.system.task",
     "__bytes": 376,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1426,7 +1426,7 @@
     "activityIdentifier": "0",
     "_raw": "AppleSMCSensorDispatcher not enabled on this device",
     "__bytes": 326,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1449,7 +1449,7 @@
     "activityIdentifier": "2768",
     "_raw": "Timed out waiting for the exit barrier block. activeSendTransactions=2",
     "__bytes": 345,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1470,7 +1470,7 @@
     "parentActivityIdentifier": "0",
     "_raw": "Activity for state dumps",
     "__bytes": 299,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1493,7 +1493,7 @@
     "activityIdentifier": "0",
     "_raw": "Cancelling XPC connection. Any further reply handler invocations will not retry messages",
     "__bytes": 363,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1516,7 +1516,7 @@
     "activityIdentifier": "0",
     "_raw": "[0x1033cf630] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()",
     "__bytes": 388,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1539,7 +1539,7 @@
     "activityIdentifier": "0",
     "_raw": "Exiting exit handler.",
     "__bytes": 296,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1562,7 +1562,7 @@
     "activityIdentifier": "0",
     "_raw": "XPC message reply connection invalidated (client likely exiting): Connection invalid",
     "__bytes": 359,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1585,7 +1585,7 @@
     "activityIdentifier": "0",
     "_raw": "Skipping registration of memory pressure handler. workspace:0x0, queue:0x984c7cc80",
     "__bytes": 357,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1606,7 +1606,7 @@
     "activityIdentifier": "0",
     "_raw": "Found class: IOExtensiblePaniclog",
     "__bytes": 308,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1629,7 +1629,7 @@
     "activityIdentifier": "0",
     "_raw": "Daemon came back up, requesting resubmission",
     "__bytes": 319,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1652,7 +1652,7 @@
     "activityIdentifier": "1953",
     "_raw": "{setupMemoryPressureMonitor} monitoring for memory pressure indications",
     "__bytes": 346,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1675,7 +1675,7 @@
     "activityIdentifier": "0",
     "_raw": "Sandbox: softwareupdated(46) deny(1) nvram-get panicmedic-auxkc-present",
     "__bytes": 346,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1698,7 +1698,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: systemstats [377] is neither clean (0x0) nor assertion-less (0x80) and cannot therefore be idle - overriding to pri 30",
     "__bytes": 407,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1721,7 +1721,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed com.apple.fskit.msdos [428]",
     "__bytes": 358,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1744,7 +1744,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed com.apple.fskit.exfat [432]",
     "__bytes": 358,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1767,7 +1767,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed WallpaperAerialsExtension [553]",
     "__bytes": 362,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1790,7 +1790,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed ContactsCoreSpotlightExtension [587]",
     "__bytes": 367,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1813,7 +1813,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed csimporter [588]",
     "__bytes": 347,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1836,7 +1836,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed BooksSpotlightExtension [591]",
     "__bytes": 360,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1859,7 +1859,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed DockControls [630]",
     "__bytes": 349,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1882,7 +1882,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed BatteriesAvocadoWidgetExtension [631]",
     "__bytes": 368,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1905,7 +1905,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed TipsWidgetExtension [633]",
     "__bytes": 356,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1928,7 +1928,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed CalculatorWidget [634]",
     "__bytes": 353,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1951,7 +1951,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed FindMyWidgetItems [635]",
     "__bytes": 354,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1974,7 +1974,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed AccessibilitySettingsWidgetExten [636]",
     "__bytes": 369,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -1997,7 +1997,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed FindMyWidgetPeople [638]",
     "__bytes": 355,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2020,7 +2020,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed RecordWidgetExtension [639]",
     "__bytes": 358,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2043,7 +2043,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed PhotosReliveWidget [643]",
     "__bytes": 355,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2066,7 +2066,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed WallpaperControlsExtension [646]",
     "__bytes": 363,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2089,7 +2089,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed JournalWidgets [647]",
     "__bytes": 351,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2112,7 +2112,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed HomeEnergyWidgetsExtension [649]",
     "__bytes": 363,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2135,7 +2135,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed CalendarWidgetExtension [650]",
     "__bytes": 360,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2158,7 +2158,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed JournalWidgetsSecure [654]",
     "__bytes": 357,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2181,7 +2181,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed RemindersWidgetExtension [655]",
     "__bytes": 361,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2204,7 +2204,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed ScreenshotControls [656]",
     "__bytes": 355,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2227,7 +2227,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed SoundIntentsExtension [657]",
     "__bytes": 358,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   },
   {
@@ -2250,7 +2250,7 @@
     "activityIdentifier": "0",
     "_raw": "memorystatus: Denying dirty-tracking opt-in for managed ShortcutsWidgetExtension [663]",
     "__bytes": 361,
-    "datatype": "macos_health",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_ul_stability",
     "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability"
   }
 ]

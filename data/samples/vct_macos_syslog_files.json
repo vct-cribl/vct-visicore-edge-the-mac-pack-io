@@ -14,7 +14,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:05 localhost bootlog[0]: BOOT_TIME 1798776125 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -32,7 +32,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -50,7 +50,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -68,7 +68,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/asl\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -86,7 +86,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/system.log\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -104,7 +104,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -122,7 +122,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -140,7 +140,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -158,7 +158,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.performance\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -176,7 +176,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.iokit.power\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -194,7 +194,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.contacts.ContactsAutocomplete\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -212,7 +212,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" sharing output destination \"/private/var/log/keybagd.log\" with ASL Module \"com.apple.mkb.internal\".\n\tOutput parameters from ASL Module \"com.apple.mkb.internal\" override any specified in ASL Module \"com.apple.mkb\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -230,7 +230,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -248,7 +248,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: Configuration Notice:\n\tASL Module \"com.apple.MessageTracer\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -266,7 +266,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:07 localhost syslogd[60]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -284,7 +284,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:24 example-mac loginwindow[99]: USER_PROCESS: 99 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -302,7 +302,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:28 example-mac loginwindow[99]: DEAD_PROCESS: 99 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -320,7 +320,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:02:28 example-mac loginwindow[99]: USER_PROCESS: 99 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -338,7 +338,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:03:19 example-mac loginwindow[885]: USER_PROCESS: 885 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -356,7 +356,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:04:50 example-mac halt[1582]: SHUTDOWN_TIME: 1798776290 737153",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -374,7 +374,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:53 localhost bootlog[0]: BOOT_TIME 1798776353 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -392,7 +392,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -410,7 +410,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -428,7 +428,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/asl\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -446,7 +446,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/system.log\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -464,7 +464,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -482,7 +482,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -500,7 +500,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -518,7 +518,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.performance\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -536,7 +536,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.iokit.power\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -554,7 +554,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.contacts.ContactsAutocomplete\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -572,7 +572,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" sharing output destination \"/private/var/log/keybagd.log\" with ASL Module \"com.apple.mkb.internal\".\n\tOutput parameters from ASL Module \"com.apple.mkb.internal\" override any specified in ASL Module \"com.apple.mkb\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -590,7 +590,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -608,7 +608,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.MessageTracer\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -626,7 +626,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:05:55 localhost syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -644,7 +644,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:06:15 example-mac loginwindow[159]: USER_PROCESS: 159 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -662,7 +662,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:06:59 example-mac halt[835]: SHUTDOWN_TIME: 1798776419 539099",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -680,7 +680,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:07 localhost bootlog[0]: BOOT_TIME 1798776427 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -698,7 +698,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -716,7 +716,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -734,7 +734,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/asl\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -752,7 +752,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -770,7 +770,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -788,7 +788,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -806,7 +806,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.performance\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -824,7 +824,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.iokit.power\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -842,7 +842,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.contacts.ContactsAutocomplete\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -860,7 +860,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" sharing output destination \"/private/var/log/keybagd.log\" with ASL Module \"com.apple.mkb.internal\".\n\tOutput parameters from ASL Module \"com.apple.mkb.internal\" override any specified in ASL Module \"com.apple.mkb\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -878,7 +878,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -896,7 +896,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.MessageTracer\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -914,7 +914,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:09 localhost syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -932,7 +932,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:12 example-mac loginwindow[158]: USER_PROCESS: 158 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -950,7 +950,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:07:39 example-mac sudo[772]: USER_PROCESS: 772 ttys001",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -968,7 +968,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:15:20 example-mac sudo[772]: DEAD_PROCESS: 772 ttys001",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -986,7 +986,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:15:22 example-mac sessionlogoutd[1423]: DEAD_PROCESS: 158 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1004,7 +1004,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:15:22 example-mac loginwindow[1435]: USER_PROCESS: 1435 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1022,7 +1022,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:15:46 example-mac reboot[1559]: SHUTDOWN_TIME: 1798776946 221452",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1040,7 +1040,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:16:40 example-mac bootlog[0]: BOOT_TIME 1798777000 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1058,7 +1058,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1076,7 +1076,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1094,7 +1094,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/asl\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1112,7 +1112,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.authd\" sharing output destination \"/var/log/system.log\" with ASL Module \"com.apple.asl\".\n\tOutput parameters from ASL Module \"com.apple.asl\" override any specified in ASL Module \"com.apple.authd\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1130,7 +1130,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1148,7 +1148,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1166,7 +1166,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1184,7 +1184,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.performance\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1202,7 +1202,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.iokit.power\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1220,7 +1220,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.contacts.ContactsAutocomplete\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1238,7 +1238,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" sharing output destination \"/private/var/log/keybagd.log\" with ASL Module \"com.apple.mkb.internal\".\n\tOutput parameters from ASL Module \"com.apple.mkb.internal\" override any specified in ASL Module \"com.apple.mkb\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1256,7 +1256,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1274,7 +1274,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: Configuration Notice:\n\tASL Module \"com.apple.MessageTracer\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1292,7 +1292,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:25 example-mac syslogd[422]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1310,7 +1310,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:17:34 example-mac loginwindow[460]: USER_PROCESS: 460 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1328,7 +1328,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:16 example-mac halt[1519]: SHUTDOWN_TIME: 1798777156 855194",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1346,7 +1346,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:19 localhost bootlog[0]: BOOT_TIME 1798777159 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1364,7 +1364,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1382,7 +1382,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1400,7 +1400,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1418,7 +1418,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1436,7 +1436,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1454,7 +1454,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.performance\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1472,7 +1472,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.iokit.power\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1490,7 +1490,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.contacts.ContactsAutocomplete\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1508,7 +1508,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" sharing output destination \"/private/var/log/keybagd.log\" with ASL Module \"com.apple.mkb.internal\".\n\tOutput parameters from ASL Module \"com.apple.mkb.internal\" override any specified in ASL Module \"com.apple.mkb\".",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1526,7 +1526,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mkb\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1544,7 +1544,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:21 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.MessageTracer\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1562,7 +1562,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:22 localhost syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1580,7 +1580,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:24 example-mac loginwindow[158]: USER_PROCESS: 158 console",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1598,7 +1598,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:19:52 example-mac halt[755]: SHUTDOWN_TIME: 1798777192 387950",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1616,7 +1616,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:33 localhost bootlog[0]: BOOT_TIME 1798778673 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1634,7 +1634,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:37 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.cdscheduler\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1652,7 +1652,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:37 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.install\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1670,7 +1670,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:37 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.authd\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1688,7 +1688,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:37 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.eventmonitor\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1706,7 +1706,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 20:44:37 localhost syslogd[121]: Configuration Notice:\n\tASL Module \"com.apple.mail\" claims selected messages.\n\tThose messages may not appear in standard system log files or in the ASL database.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1724,7 +1724,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 04:49:48 example-mac shutdown[7494]: SHUTDOWN_TIME: 1798692588 923234",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1742,7 +1742,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 04:59:59 example-mac syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1760,7 +1760,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 05:10:28 example-mac syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1778,7 +1778,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 05:24:39 example-mac syslogd[121]: ASL Sender Statistics",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1796,7 +1796,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 06:11:17 example-mac halt[19497]: SHUTDOWN_TIME: 1798697477 4651",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_system_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_system_log"
   },
   {
@@ -1814,7 +1814,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:07-08 localhost Installer Progress[57]: Progress UI App Starting",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1832,7 +1832,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:07-08 localhost Installer Progress[57]: Logging also using os_log, installerProgressLog = 0xbe5020080",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1850,7 +1850,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac loginwindow[99]: authorizeWithEmptyAuthorizationForRights: Requesting provided rights: 32",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1868,7 +1868,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac suhelperd[184]: SUHelper: No factory version info exists in EAN.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1886,7 +1886,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac loginwindow[99]: Current OS version 25.7.83.0.0,0 != factory OS version . No update required.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1904,7 +1904,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: softwareupdated: Starting with build 26.6.2 (25G83)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1922,7 +1922,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Initializing SoftwareUpdateMacController (SUMacControllerServer)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1940,7 +1940,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Initialized SoftwareUpdateMacController (SUMacControllerServer)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1958,7 +1958,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: -[SUOSUManagedServiceDaemon migrationOldDeclarationsToPersistencePath]_block_invoke: No old declarations to migrate",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1976,7 +1976,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: shouldDoPeriodicMDMActions: maximumManagedDoItLaterDeferralCount: (null), managedDoItLaterDeferralCount: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -1994,7 +1994,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Not authorized to clear preference SplatProductVersion",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2012,7 +2012,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Not authorized to clear preference TimeOfSemiSplatCompletion",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2030,7 +2030,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Not authorized to clear preference DDMPastDuePaddedEnforcementDateKey",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2048,7 +2048,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: SUOSUServiceDaemon: Use standard 6 hour auto update interval",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2066,7 +2066,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: authorizeWithEmptyAuthorizationForRights: Requesting provided rights: 1",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2084,7 +2084,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: CacheDeleteSetCacheable: 1",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2102,7 +2102,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: /Library/Bundles does not exist - watching for directory creation",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2120,7 +2120,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Previous System Version : (null), Current System Version : 26.6.2 (25G83)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2138,7 +2138,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Adding client SUUpdateServiceClient pid=127, uid=0, installAuth=NO rights=(), transactions=0 (/usr/libexec/mobileassetd)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2156,7 +2156,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: -[SUPreferenceManager migratePreferencesAfterUpdate]: Migrating existing splat setting to SplatEnabled",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2174,7 +2174,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: SUPreferenceManager: Setting SplatEnabled = 1",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2192,7 +2192,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: SUPreferenceManager: Setting PostSuccessfulMinorUpdatePostLogOutNotification = 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2210,7 +2210,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: softwareupdated startup time: 0.183826",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2228,7 +2228,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac UpdateSettingsTool[40]: authorizeWithEmptyAuthorizationForRights: Requesting provided rights: 32",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2246,7 +2246,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: BackgroundActivity: Activity check-in with interval 0 seconds",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2264,7 +2264,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:09-08 example-mac softwareupdated[199]: Event handler called with flags: 103",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2282,7 +2282,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: System doesn't have bridgeOS",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2300,7 +2300,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: Mac is connected to power, not shutting down",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2318,7 +2318,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: skipping WiFi scan because there default WiFi interface name is nil.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2336,7 +2336,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: most frequent language: en",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2354,7 +2354,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: most frequent language: es-US",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2372,7 +2372,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: most frequent language: es-419",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2390,7 +2390,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: most frequent language: es",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2408,7 +2408,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: LCA: most frequent country code: US",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2426,7 +2426,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac suhelperd[184]: DISPATCH_MACH_NO_SENDERS for client port.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2444,7 +2444,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac suhelperd[184]: DISPATCH_MACH_DISCONNECTED for client port.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2462,7 +2462,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac suhelperd[184]: Client(pid:40) has disconnected.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2480,7 +2480,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: IASGetCurrentInstallPhaseList: Unable to get phases",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2498,7 +2498,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: IASGetCurrentInstallPhase: Unable to get the current phase name",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2516,7 +2516,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: currentPhase = \"(null)\", phases = (null)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2534,7 +2534,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: Progress app is loading…",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2552,7 +2552,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: Progress app is running with no progress set",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2570,7 +2570,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: Progress app is running…",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2588,7 +2588,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: Using progress phase: Language Chooser",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2606,7 +2606,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: Logging also using os_log, installerProgressLog = 0x9a935ef80",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2624,7 +2624,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Installer Progress[57]: Connected processes {\n\t    \"00000000-0000-0000-0000-000000000000\" =     {\n\t        \"Phase Name\" = \"Language Chooser\";\n\t        \"Process ID\" = 186;\n\t        UUID = \"00000000-0000-0000-0000-000000000000\";\n\t    };\n\t}",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2642,7 +2642,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: Setup: Factory cable attached: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2660,7 +2660,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: SCNetworkSetEstablishDefaultConfiguration returned 0 error Success!",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2678,7 +2678,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: reachability flags returned: 2",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2696,7 +2696,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: network is reachable",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2714,7 +2714,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: network reachable?: 1",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2732,7 +2732,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: Running LCA state machine. State: 5",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2750,7 +2750,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:13-08 example-mac Language Chooser[186]: System state: bluetooth: 1, unambiguous mouse: 1, unambiguous keyboard: 1, single ambiguous device: 0, multiple ambiguous devices: 0, screen watcher: 0, factory cable attached: 0, auto-advancing: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2768,7 +2768,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: bootpolicy_mdm_is_managed: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2786,7 +2786,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: LP is not managed, check security mode to determine if we should use bootstrap token",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2804,7 +2804,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: On full security mode, allow use of bootstrap token",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2822,7 +2822,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: SUOSULoginCredentialPolicyManager: No update downloaded and prepared.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2840,7 +2840,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: SUOSUServiceDaemon: Untracked client connected: softwareupdated (type = untracked, pid = 199, uid = 200, path = /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2858,7 +2858,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:14-08 example-mac softwareupdated[199]: SUOSUMobileSoftwareUpdateController: Appending additionalUpdateMetricEventFields: {\n\t    AllowBootstrapTokenOnFullSecurity = true;\n\t}",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2876,7 +2876,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac Language Chooser[186]: ISAP: hide progress UI called",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2894,7 +2894,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac Installer Progress[57]: Hiding Progress UI",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2912,7 +2912,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac Language Chooser[186]: hello started",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2930,7 +2930,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac Installer Progress[57]: Setting window alpha values to 0.0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2948,7 +2948,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac Installer Progress[57]: Ordering windows out",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2966,7 +2966,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac com.apple.MobileSoftwareUpdate.CleanupPreparePathService[376]: Recorded item in install history database: \"macOS 26.6.2\" (26.6.2)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -2984,7 +2984,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:16-08 example-mac com.apple.MobileSoftwareUpdate.CleanupPreparePathService[376]: Successfully wrote install history to /Library/Receipts/InstallHistory.plist",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3002,7 +3002,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:20-08 example-mac Language Chooser[186]: hello dismissed",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3020,7 +3020,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:20-08 example-mac Language Chooser[186]: LCA: Refreshing language list",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3038,7 +3038,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:20-08 example-mac Language Chooser[186]: show choice window",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3056,7 +3056,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:20-08 example-mac Language Chooser[186]: No primary language hint found",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3074,7 +3074,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:21-08 example-mac Installer Progress[57]: Unable to quit because there are connected processes",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3092,7 +3092,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac Language Chooser[186]: continue pressed",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3110,7 +3110,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac Language Chooser[186]: Waiting for buddy to launch...",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3128,7 +3128,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac Language Chooser[186]: Error clearing paired BT accessories cookie: Error Domain=NSCocoaErrorDomain Code=4 \"“.DeletePairedBluetoothAccessories” couldn’t be removed.\" UserInfo={NSUserStringVariant=(\n\t    Remove\n\t), NSFilePath=/var/db/.DeletePairedBluetoothAccessories, NSURL=file:///var/db/.DeletePairedBluetoothAccessories, NSUnderlyingError=0x9a925d2c0 {Error Domain=NSPOSIXErrorDomain Code=2 \"No such file or directory\"}}",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3146,7 +3146,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac Language Chooser[186]: notify_post result: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3164,7 +3164,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac bootinstalld[417]: BootTimeInstall: Configuring sandbox...",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3182,7 +3182,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac bootinstalld[417]: BootTimeInstall: Sandbox successfully configured",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3200,7 +3200,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac bootinstalld[417]: Adding bootinstalld client (loginwindow (pid = 99, uid = 0, path = /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow, connection remote object interface = <NSXPCInterface: 0x104ececa0>, exported interface = <NSXPCInterface: 0x104ecf8b0>, remote object proxy = <__NSXPCInterfaceProxy_IASBootTimeInstallClientProtocol: 0x104eced30>)), total: 1",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3218,7 +3218,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:24-08 example-mac bootinstalld[417]: BootTimeInstall: Client loginwindow[99]: Connected.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3236,7 +3236,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Setup Assistant[487]: Starting Setup Assistant with uid 248…",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3254,7 +3254,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Setup Assistant[487]: Logging also using os_log, installerProgressLog = 0xbcedec940",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3272,7 +3272,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Setup Assistant[487]: ISAP: Done with Phase \"Setup Assistant\"",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3290,7 +3290,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Setup Assistant[487]: ISAP: hide progress UI called",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3308,7 +3308,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Installer Progress[57]: Done with phase = \"Setup Assistant\"",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3326,7 +3326,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Installer Progress[57]: Phase \"Setup Assistant\" is not a registered phase, ending progress",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3344,7 +3344,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Installer Progress[57]: IASClearInstallProgress: Clearing Registry",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3362,7 +3362,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:29-08 example-mac Installer Progress[57]: Ending progress UI via 100% progress",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3380,7 +3380,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: authorizeWithEmptyAuthorizationForRights: Requesting provided rights: 32",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3398,7 +3398,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: SUOSUShimController: Last scan failed, should re-scan",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3416,7 +3416,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: Query for available updates: FINISHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3434,7 +3434,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: Controller: currentPallasAudience - (null), shouldScan - 1, productKeysInActiveForegroundTransactions - 0, client = 4, shouldScanForClient: 0, foregroundScan: 0",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3452,7 +3452,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: SUOSUShimController: Refreshing available updates after startup.",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3470,7 +3470,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac softwareupdated[199]: SUOSUServiceDaemon: Untracked client connected: Setup Assistant (type = untracked, pid = 487, uid = 248, path = /System/Library/CoreServices/Setup Assistant.app/Contents/MacOS/Setup Assistant)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3488,7 +3488,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: SUOSUShimController: no need to set properties b/c updates didn't change",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3506,7 +3506,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Evaluating products to determine the latest qualifying MajorOS product",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3524,7 +3524,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: SUPreferenceManager: Setting LastRecommendedMajorOSBundleIdentifier =",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3542,7 +3542,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac Setup Assistant[487]: SUOSUShimController: Armed: 0, with mode: 0, date: (null), updates queued for later: (\n\t)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3560,7 +3560,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac softwareupdated[199]: SUOSUMobileSoftwareUpdateController: Starting scan with options: Background=0, MDMInitiated=0, DisablePSUS=1, requestedPMV=(null), splatOnly=0)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3578,7 +3578,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac softwareupdated[199]: SUOSUMobileSoftwareUpdateController: Set bridgeOS catalog override to catalogURL default",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3596,7 +3596,7 @@
     "__isBroken": true,
     "__raw": "2026-12-31 20:02:30-08 example-mac softwareupdated[199]: SUOSUMobileSoftwareUpdateController: Setting requestedPMV to nil",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_install_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_install_log"
   },
   {
@@ -3614,7 +3614,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=root ; COMMAND=/usr/bin/id -un",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3632,7 +3632,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=root ; COMMAND=/bin/ls /var/log",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3650,7 +3650,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=nobody ; COMMAND=/usr/bin/true",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3668,7 +3668,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=root ; COMMAND=/usr/sbin/systemsetup -getremotelogin",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3686,7 +3686,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=nobody ; COMMAND=/usr/bin/sudo -n /usr/bin/true",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3704,7 +3704,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=root ; COMMAND=/usr/bin/defaults read\n    /Library/Preferences/com.apple.alf",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3722,7 +3722,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:26 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=root ; COMMAND=/bin/launchctl print system/com.apple.syslogd",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3740,7 +3740,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:38 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=nobody ; COMMAND=/usr/bin/true",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3758,7 +3758,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:38 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=nobody ; COMMAND=/usr/bin/sudo -n /usr/bin/true",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3776,7 +3776,7 @@
     "__isBroken": true,
     "__raw": "Dec 31 21:13:50 : example-user :\n    PWD=/Users/example-user/work/example-project/example-project ;\n    USER=nobody ; COMMAND=/usr/bin/true",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_sudo_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_sudo_log"
   },
   {
@@ -3794,7 +3794,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:08.980 <airport[125]> configdStart: ****** [AirPort logger started] ******",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3812,7 +3812,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:08.991 [airport]/125 @[4.409530] (configdIODriverInterface.m:400) dq:'com.apple.main-thread'/tid[0x3f5] FreedDeviceNodeListManager initialized, list[0x992d0a460] lock[0x992cfc2a0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3830,7 +3830,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.118 Usb Host Notification NOT activated",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3848,7 +3848,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.125 [airport]/125 @[4.543971] (CWXPCSubsystem.m:9776) dq:'xpc-subsystem.internal'/tid[0x550] AutoJoin ENABLED (assert=no, activity=no, join=no, until=(null), prev=DISABLED)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3866,7 +3866,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.164 [airport]/125 @[4.582363] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] en0: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3884,7 +3884,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.164 [airport]/125 @[4.582430] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] en0 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3902,7 +3902,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.164 [airport]/125 @[4.582872] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] en1: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3920,7 +3920,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:09.164 [airport]/125 @[4.582911] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] en1 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3938,7 +3938,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:29.577 [airport]/125 @[24.941340] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] utun0: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3956,7 +3956,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:29.577 [airport]/125 @[24.941764] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] utun0 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3974,7 +3974,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:31.895 [airport]/125 @[27.259388] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] utun1: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -3992,7 +3992,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:31.895 [airport]/125 @[27.259457] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] utun1 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4010,7 +4010,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:32.176 [airport]/125 @[27.540250] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] utun2: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4028,7 +4028,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:32.176 [airport]/125 @[27.540341] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] utun2 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4046,7 +4046,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:32.179 [airport]/125 @[27.542984] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] utun3: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4064,7 +4064,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:32.179 [airport]/125 @[27.543054] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] utun3 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4082,7 +4082,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:39.251 [airport]/125 @[34.614982] (airportdMain.m:1902) dq:'com.apple.airportd.server.timer.q'/tid[0xba5] Health check alive, checkin@[34.614956], fault[0] crash[0] threshold[5 sec], count[30], gRunLoop: checkin@[34.530513] count[30] last[34.530513] max[1.005272] diff[0.084442], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4100,7 +4100,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:02:40.795 [airport]/125 @[36.159042] (CWXPCSubsystem.m:9706) dq:'xpc-subsystem.internal'/tid[0xa62] WoW DISABLED (assert=no, pref=no activity=no, ps=ac, icloud=no, tcpka=enabled, pno=enabled, lpas=yes)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4118,7 +4118,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:09.331 [airport]/125 @[64.693978] (airportdMain.m:1902) dq:'com.apple.airportd.server.timer.q'/tid[0x581] Health check alive, checkin@[64.693938], fault[0] crash[0] threshold[5 sec], count[60], gRunLoop: checkin@[64.530661] count[60] last[64.530661] max[1.005272] diff[0.163276], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4136,7 +4136,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:22.496 [airport]/125 @[77.858563] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x3f5] utun4: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4154,7 +4154,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:22.496 [airport]/125 @[77.858942] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x3f5] utun4 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4172,7 +4172,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:37.925 [airport]/125 @[93.287124] (configdIODriverInterface.m:4392) dq:'com.apple.main-thread'/tid[0x3f5] utun3 Removing, eventClass[0x00000002] eventType[0x0000000b], function:'_dlilEventCallback'/4617",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4190,7 +4190,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:37.929 [airport]/125 @[93.291922] (configdIODriverInterface.m:4392) dq:'com.apple.main-thread'/tid[0x3f5] utun2 Removing, eventClass[0x00000002] eventType[0x0000000b], function:'_dlilEventCallback'/4617",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4208,7 +4208,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:37.934 [airport]/125 @[93.296431] (configdIODriverInterface.m:4392) dq:'com.apple.main-thread'/tid[0x3f5] utun1 Removing, eventClass[0x00000002] eventType[0x0000000b], function:'_dlilEventCallback'/4617",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4226,7 +4226,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:37.936 [airport]/125 @[93.298244] (configdIODriverInterface.m:4392) dq:'com.apple.main-thread'/tid[0x3f5] utun0 Removing, eventClass[0x00000002] eventType[0x0000000b], function:'_dlilEventCallback'/4617",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4244,7 +4244,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:03:39.424 [airport]/125 @[94.787009] (airportdMain.m:1902) dq:'com.apple.airportd.server.timer.q'/tid[0x2b7d] Health check alive, checkin@[94.786879], fault[0] crash[0] threshold[5 sec], count[90], gRunLoop: checkin@[94.533323] count[90] last[94.533323] max[1.008727] diff[0.253555], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4262,7 +4262,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:04:09.512 [airport]/125 @[124.874010] (airportdMain.m:1902) dq:'com.apple.airportd.server.timer.q'/tid[0x2165] Health check alive, checkin@[124.873975], fault[0] crash[0] threshold[5 sec], count[120], gRunLoop: checkin@[124.533654] count[120] last[124.533654] max[1.008727] diff[0.340320], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4280,7 +4280,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:04:39.668 [airport]/125 @[155.030247] (airportdMain.m:1902) dq:'com.apple.airportd.server.timer.q'/tid[0x2165] Health check alive, checkin@[155.030209], fault[0] crash[0] threshold[5 sec], count[150], gRunLoop: checkin@[154.533194] count[150] last[154.533194] max[1.008727] diff[0.497014], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4298,7 +4298,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:05:56.835 <airport[197]> configdStart: ****** [AirPort logger started] ******",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4316,7 +4316,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:05:56.838 [airport]/197 @[4.282367] (configdIODriverInterface.m:400) dq:'com.apple.main-thread'/tid[0x441] FreedDeviceNodeListManager initialized, list[0x9910f9d40] lock[0x9910f02a0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4334,7 +4334,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:05:56.973 Usb Host Notification NOT activated",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4352,7 +4352,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:05:56.982 [airport]/197 @[4.425991] (CWXPCSubsystem.m:9776) dq:'xpc-subsystem.internal'/tid[0x560] AutoJoin ENABLED (assert=no, activity=no, join=no, until=(null), prev=DISABLED)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4370,7 +4370,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:07:10.746 <airport[193]> configdStart: ****** [AirPort logger started] ******",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4388,7 +4388,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:07:10.749 [airport]/193 @[4.166497] (configdIODriverInterface.m:400) dq:'com.apple.main-thread'/tid[0x441] FreedDeviceNodeListManager initialized, list[0xabf12c990] lock[0xabf1142a0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4406,7 +4406,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:07:10.887 Usb Host Notification NOT activated",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4424,7 +4424,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:07:10.893 [airport]/193 @[4.310409] (CWXPCSubsystem.m:9776) dq:'xpc-subsystem.internal'/tid[0x55c] AutoJoin ENABLED (assert=no, activity=no, join=no, until=(null), prev=DISABLED)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4442,7 +4442,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:12:11.660 [airport]/193 @[304.928268] (CWXPCSubsystem.m:9706) dq:'xpc-subsystem.internal'/tid[0x21cc] WoW DISABLED (assert=no, pref=no activity=no, ps=ac, icloud=yes, tcpka=enabled, pno=enabled, lpas=yes)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4460,7 +4460,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:17:26.921 <airport[483]> configdStart: ****** [AirPort logger started] ******",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4478,7 +4478,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:17:26.923 [airport]/483 @[47.423756] (configdIODriverInterface.m:400) dq:'com.apple.main-thread'/tid[0x9cb] FreedDeviceNodeListManager initialized, list[0xb95109e90] lock[0xb94cf8380]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4496,7 +4496,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:17:27.087 Usb Host Notification NOT activated",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4514,7 +4514,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:17:27.093 [airport]/483 @[47.593501] (CWXPCSubsystem.m:9776) dq:'xpc-subsystem.internal'/tid[0xafb] AutoJoin ENABLED (assert=no, activity=no, join=no, until=(null), prev=DISABLED)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4532,7 +4532,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:18:03.946 [airport]/483 @[84.443156] (CWXPCSubsystem.m:9706) dq:'xpc-subsystem.internal'/tid[0xb08] WoW DISABLED (assert=no, pref=no activity=no, ps=ac, icloud=yes, tcpka=enabled, pno=enabled, lpas=yes)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4550,7 +4550,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:19:23.197 <airport[189]> configdStart: ****** [AirPort logger started] ******",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4568,7 +4568,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:19:23.199 [airport]/189 @[4.804947] (configdIODriverInterface.m:400) dq:'com.apple.main-thread'/tid[0x43a] FreedDeviceNodeListManager initialized, list[0x7951762e0] lock[0x79515c2a0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4586,7 +4586,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:19:23.331 Usb Host Notification NOT activated",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4604,7 +4604,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:19:23.346 [airport]/189 @[4.952018] (CWXPCSubsystem.m:9776) dq:'xpc-subsystem.internal'/tid[0x49e] AutoJoin ENABLED (assert=no, activity=no, join=no, until=(null), prev=DISABLED)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4622,7 +4622,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:44:38.881 [airport]/190 @[6.425553] (configdIODriverInterface.m:4611) dq:'com.apple.main-thread'/tid[0x431] en0: KEV_DL_IF_ATTACHED",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4640,7 +4640,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:44:38.881 [airport]/190 @[6.431853] (configdIODriverInterface.m:4306) dq:'com.apple.main-thread'/tid[0x431] en0 Adding, eventClass[0x00000002] eventType[0x00000009], function:'_dlilEventCallback'/4612",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4658,7 +4658,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 20:44:55.318 [airport]/190 @[22.861948] (CWXPCSubsystem.m:9706) dq:'xpc-subsystem.internal'/tid[0x568] WoW DISABLED (assert=no, pref=no activity=no, ps=ac, icloud=yes, tcpka=enabled, pno=enabled, lpas=yes)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4676,7 +4676,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 04:55:00.391 [airport]/181 @[305.913022] (CWXPCSubsystem.m:9706) dq:'xpc-subsystem.internal'/tid[0x15e9] WoW DISABLED (assert=no, pref=no activity=no, ps=ac, icloud=yes, tcpka=enabled, pno=enabled, lpas=yes)",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4694,7 +4694,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 05:06:36.559 [airport]/181 @[1001.760758] (airportdMain.m:1968) dq:'com.apple.airportd.server.timer.q'/tid[0xefea] Health check alive, checkin@[1001.760726], fault[0] crash[0] threshold[5 sec], count[990], gRunLoop: checkin@[1001.275310] count[996] last[1001.275310] max[1.018482] diff[0.485415], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4712,7 +4712,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 05:07:06.671 [airport]/181 @[1031.872327] (airportdMain.m:1968) dq:'com.apple.airportd.server.timer.q'/tid[0x31e7] Health check alive, checkin@[1031.872295], fault[0] crash[0] threshold[5 sec], count[1020], gRunLoop: checkin@[1031.275740] count[1026] last[1031.275740] max[1.018482] diff[0.596554], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4730,7 +4730,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 05:07:36.838 [airport]/181 @[1062.039654] (airportdMain.m:1968) dq:'com.apple.airportd.server.timer.q'/tid[0xefea] Health check alive, checkin@[1062.039617], fault[0] crash[0] threshold[5 sec], count[1050], gRunLoop: checkin@[1061.278519] count[1056] last[1061.278519] max[1.018482] diff[0.761098], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4748,7 +4748,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 05:08:07.043 [airport]/181 @[1092.244613] (airportdMain.m:1968) dq:'com.apple.airportd.server.timer.q'/tid[0xf15f] Health check alive, checkin@[1092.244581], fault[0] crash[0] threshold[5 sec], count[1080], gRunLoop: checkin@[1091.279376] count[1086] last[1091.279376] max[1.018482] diff[0.965204], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   },
   {
@@ -4766,7 +4766,7 @@
     "__isBroken": true,
     "__raw": "Thu Dec 31 05:08:37.255 [airport]/181 @[1122.456635] (airportdMain.m:1968) dq:'com.apple.airportd.server.timer.q'/tid[0xf15f] Health check alive, checkin@[1122.456588], fault[0] crash[0] threshold[5 sec], count[1110], gRunLoop: checkin@[1122.283615] count[1117] last[1122.283615] max[1.018482] diff[0.172972], faults[0], last faulted @count[0], thresholdExceeded[0]",
     "cribl_breaker": "fallback",
-    "datatype": "macos_syslog_files",
+    "__packsource": "vct-visicore-edge-the-mac-pack-io.macos_file_wifi_log",
     "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_wifi_log"
   }
 ]

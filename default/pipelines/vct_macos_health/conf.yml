@@ -32,7 +32,7 @@ functions:
     conf:
       add:
         - name: sourcetype
-          value: datatype
+          value: __packsource
         - name: index
           value: C.vars.vct_index_health
   - id: serialize
@@ -48,7 +48,6 @@ functions:
         - "!source"
         - "!sourcetype"
         - "!index"
-        - "!datatype"
         - "*"
   - id: eval
     description: Removes the top-level copies of the fields now in _raw
@@ -61,6 +60,5 @@ functions:
         - source
         - sourcetype
         - index
-        - datatype
       remove:
         - "*"
