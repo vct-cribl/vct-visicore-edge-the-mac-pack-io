@@ -53,7 +53,7 @@ functions:
     conf:
       add:
         - name: datatype
-          value: "/snapshots/.test(source) ? C.vars.vct_datatype_osquery_snapshots : C.vars.vct_datatype_osquery_results"
+          value: "/snapshots.log$/.test(source) ? C.vars.vct_datatype_osquery_snapshots : C.vars.vct_datatype_osquery_results"
   - id: eval
     description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
     filter: C.vars.vct_enable_splunk_fields
